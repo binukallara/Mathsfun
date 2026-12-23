@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ഗണിത മിത്ര – വിരലുകൊണ്ട് കണക്ക്, ദിവസവും പരിശീലനം</title>
+<meta name="description" content="കുട്ടികൾക്കായി വിരൽ ഗണിതം, ഗണിത ട്രിക്കുകൾ, ദിവസേനയുള്ള ചലഞ്ച്.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><b>✋ ഗണിത മിത്ര</b>
+<nav><a href="#daily">ഇന്നത്തെ ചലഞ്ച്</a><a href="#finger">വിരൽ ഗണിതം</a><a href="#nine">9 ന്റെ പട്ടിക</a><a href="#tricks">ട്രിക്കുകൾ</a></nav></header>
+
+<section class="hero"><h1>വിരലുകൾ ഗണിതം പഠിപ്പിക്കും!</h1>
+<p>കളിച്ചും ചിരിച്ചും ദിവസവും 5 മിനിറ്റ്. കണക്ക് ഇനി പേടിസ്വപ്നമല്ല.</p>
+<div class="stats"><span>🔥 തുടർച്ച: <b id="streak">0</b> ദിവസം</span><span>🏆 മികച്ചത്: <b id="best">0</b></span></div>
+<a class="btn" href="#daily">ഇന്നത്തെ ചലഞ്ച് തുടങ്ങാം</a></section>
+
+<section id="daily"><h2>📅 ഇന്നത്തെ ചലഞ്ച്</h2>
+<div class="card" id="quiz"></div></section>
+
+<section id="finger"><h2>✋ വിരൽ കൊണ്ട് കൂട്ടാം (0–99)</h2>
+<p>വലതു കൈ = <b>ഒറ്റകൾ</b>, ഇടതു കൈ = <b>പത്തുകൾ</b>. തള്ളവിരൽ = 5, ബാക്കി ഓരോ വിരലും = 1.
+ഉദാ: 22 + 66 → പത്തിൽ 2+6 = 8, ഒറ്റയിൽ 2+6 = 8 → <b>88</b>.</p>
+<div class="card"><div class="row"><input id="a" type="number" min="0" max="99" value="22">
+<span>+</span><input id="b" type="number" min="0" max="99" value="66">
+<button class="btn" id="go">കാണിക്കൂ</button></div><div id="out"></div></div></section>
+
+<section id="nine"><h2>🖐️ 9 ന്റെ പട്ടി വിരലുകൊണ്ട്</h2>
+<p>10 വിരലുകൾ നിരത്തുക. 9 × n ന് n-ാമത്തെ വിരൽ മടക്കുക. ഇടത് വശത്തെ വിരലുകൾ = പത്തുകൾ, വലത് വശത്തേത് = ഒറ്റകൾ.</p>
+<div class="card"><div id="nbtn" class="row"></div><div id="nout"></div></div></section>
+
+<section id="tricks"><h2>✨ ഗണിത ട്രിക്കുകൾ</h2><div id="tgrid" class="grid"></div></section>
+
+<footer>ഗണിത മിത്ര • സ്വതന്ത്ര വിദ്യാഭ്യാസ പ്രോജക്റ്റ് • GitHub Pages-ൽ ഹോസ്റ്റ് ചെയ്തത്</footer>
+<script src="app.js"></script>
+</body></html>
